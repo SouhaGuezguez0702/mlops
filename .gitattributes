@@ -1,0 +1,4 @@
+Jenkinsfile text eol=lf
+*.yml text eol=lf
+jenkins/Dockerfile text eol=lf
+jenkins/plugins.txt text eol=lf
